@@ -1,0 +1,7 @@
+.vscode/
+build/
+*.elf
+*.bin
+*.hex
+*.map
+.DS_Store
