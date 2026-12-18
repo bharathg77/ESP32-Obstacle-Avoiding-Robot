@@ -1,7 +1,7 @@
 #include <Servo.h>
 Servo myservo;
 
-//motor driver
+//motor driver pins
 int in1 = 4;
 int in2 = 13;
 int in3 = 17;
